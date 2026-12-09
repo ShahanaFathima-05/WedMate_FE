@@ -1,7 +1,8 @@
+
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: ' https://wedmate-be.onrender.com',
+    baseURL: 'https://wedmate-be.onrender.com/api',
     headers: {
         'Content-Type': 'application/json'
     }
